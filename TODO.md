@@ -1,0 +1,4 @@
+- [x] Remove BackgroundBeamsWithCollision wrapper from app/page.tsx and replace with a static div
+- [x] Remove the import of BackgroundBeamsWithCollision from app/page.tsx
+- [x] Delete the components/ui/background-beams-with-collision.tsx file since it's no longer used
+- [x] Test the home page to ensure the background is static and no moving elements
